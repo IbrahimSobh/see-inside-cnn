@@ -2,6 +2,8 @@
 
 What does a convolutional neural network see? Short notebooks with minimal PyTorch code, one idea in each.
 
+![One result from each notebook: saliency maps, neurons, content, DeepDream, GAP, Grad-CAM, fooling and style transfer](images/collage.jpg)
+
 By [Ibrahim Sobh](https://www.linkedin.com/in/ibrahim-sobh-phd-8681757/)
 
 | | Notebook | Question | |
