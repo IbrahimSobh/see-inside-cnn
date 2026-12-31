@@ -1,21 +1,29 @@
 # See inside CNNs
 
-What does a convolutional neural network see? Short notebooks with minimal PyTorch code, one idea in each.
+What does a convolutional neural network see? Short notebooks with minimal PyTorch code, one idea in each, and a free interactive course that explains them.
 
-![One result from each notebook: saliency maps, neurons, content, DeepDream, GAP, Grad-CAM, fooling and style transfer](images/collage.jpg)
+## 🚀 Take the free course: [ibrahimsobh.github.io/see-inside-cnn](https://ibrahimsobh.github.io/see-inside-cnn/)
+
+Eight lessons, one for each notebook, with demos that you control beside the notebook's own code. Pass the final quiz to get a free certificate.
+
+✅ Free · no sign-up · runs in your browser · about 3.5 hours
+
+[![One result from each notebook: saliency maps, neurons, content, DeepDream, GAP, Grad-CAM, fooling and style transfer](images/collage.jpg)](https://ibrahimsobh.github.io/see-inside-cnn/)
 
 By [Ibrahim Sobh](https://www.linkedin.com/in/ibrahim-sobh-phd-8681757/)
 
-| | Notebook | Question | |
-|---|---|---|---|
-| 01 | [Saliency maps](01_saliencymaps.ipynb) | Which pixels matter most for the network's answer? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IbrahimSobh/see-inside-cnn/blob/master/01_saliencymaps.ipynb) |
-| 02 | [What does a neuron respond to most?](02_optimize_image_wrt_neuron.ipynb) | What kind of image excites a chosen neuron? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IbrahimSobh/see-inside-cnn/blob/master/02_optimize_image_wrt_neuron.ipynb) |
-| 03 | [What does each layer remember?](03_optimize_image_wrt_content.ipynb) | Can we rebuild an image from the activations of one layer? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IbrahimSobh/see-inside-cnn/blob/master/03_optimize_image_wrt_content.ipynb) |
-| 04 | [DeepDream](04_deep_dream.ipynb) | What happens if the network exaggerates what it sees? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IbrahimSobh/see-inside-cnn/blob/master/04_deep_dream.ipynb) |
-| 05 | [Global Average Pooling (GAP)](05_gap_visualization.ipynb) | Can we design a network that shows where it finds each class? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IbrahimSobh/see-inside-cnn/blob/master/05_gap_visualization.ipynb) |
-| 06 | [Grad-CAM](06_grad_cam.ipynb) | Which region of the image led to a given class? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IbrahimSobh/see-inside-cnn/blob/master/06_grad_cam.ipynb) |
-| 07 | [Fool the network](07_fool_the_network.ipynb) | Can a change that we cannot see change the answer? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IbrahimSobh/see-inside-cnn/blob/master/07_fool_the_network.ipynb) |
-| 08 | [Neural style transfer](08_style_transfer.ipynb) | Can we show the content of one image in the style of another? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IbrahimSobh/see-inside-cnn/blob/master/08_style_transfer.ipynb) |
+## The notebooks and their lessons
+
+| | Notebook | Question | Course | Colab |
+|---|---|---|---|---|
+| 01 | [Saliency maps](01_saliencymaps.ipynb) | Which pixels matter most for the network's answer? | [Lesson 1](https://ibrahimsobh.github.io/see-inside-cnn/#saliency) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IbrahimSobh/see-inside-cnn/blob/master/01_saliencymaps.ipynb) |
+| 02 | [What does a neuron respond to most?](02_optimize_image_wrt_neuron.ipynb) | What kind of image excites a chosen neuron? | [Lesson 2](https://ibrahimsobh.github.io/see-inside-cnn/#neurons) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IbrahimSobh/see-inside-cnn/blob/master/02_optimize_image_wrt_neuron.ipynb) |
+| 03 | [What does each layer remember?](03_optimize_image_wrt_content.ipynb) | Can we rebuild an image from the activations of one layer? | [Lesson 3](https://ibrahimsobh.github.io/see-inside-cnn/#layers) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IbrahimSobh/see-inside-cnn/blob/master/03_optimize_image_wrt_content.ipynb) |
+| 04 | [DeepDream](04_deep_dream.ipynb) | What happens if the network exaggerates what it sees? | [Lesson 4](https://ibrahimsobh.github.io/see-inside-cnn/#deepdream) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IbrahimSobh/see-inside-cnn/blob/master/04_deep_dream.ipynb) |
+| 05 | [Global Average Pooling (GAP)](05_gap_visualization.ipynb) | Can we design a network that shows where it finds each class? | [Lesson 5](https://ibrahimsobh.github.io/see-inside-cnn/#gap) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IbrahimSobh/see-inside-cnn/blob/master/05_gap_visualization.ipynb) |
+| 06 | [Grad-CAM](06_grad_cam.ipynb) | Which region of the image led to a given class? | [Lesson 6](https://ibrahimsobh.github.io/see-inside-cnn/#gradcam) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IbrahimSobh/see-inside-cnn/blob/master/06_grad_cam.ipynb) |
+| 07 | [Fool the network](07_fool_the_network.ipynb) | Can a change that we cannot see change the answer? | [Lesson 7](https://ibrahimsobh.github.io/see-inside-cnn/#fooling) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IbrahimSobh/see-inside-cnn/blob/master/07_fool_the_network.ipynb) |
+| 08 | [Neural style transfer](08_style_transfer.ipynb) | Can we show the content of one image in the style of another? | [Lesson 8](https://ibrahimsobh.github.io/see-inside-cnn/#style) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IbrahimSobh/see-inside-cnn/blob/master/08_style_transfer.ipynb) |
 
 ## The main idea
 
@@ -97,6 +105,24 @@ Change the image to match the content of a photo and the style of a painting at 
 ![Neural style transfer](images/08_style_transfer.jpg)
 
 Paper: [A Neural Algorithm of Artistic Style](https://arxiv.org/abs/1508.06576)
+
+---
+## 🎞️ Presenting it? Use the slides: [ibrahimsobh.github.io/see-inside-cnn/slides.html](https://ibrahimsobh.github.io/see-inside-cnn/slides.html)
+
+**26 slides** that follow the course, with speaker notes, for teachers, trainers and anyone giving a talk on CNNs.
+
+⌨️ **←** / **→** move · **N** speaker notes · **T** light or dark · **F** full screen
+
+📄 **[Download the slides as PDF](https://ibrahimsobh.github.io/see-inside-cnn/see-inside-cnn-slides.pdf)** (26 pages, without the speaker notes)
+
+[![Slide 20, "A change you cannot see can change the answer": a photo of two cats that VGG16 calls "Egyptian cat" with 87.2%, the tiny change magnified 10 times, and the changed photo, which looks the same but is called "desktop computer" with 72.9%](images/slides-preview.png)](https://ibrahimsobh.github.io/see-inside-cnn/slides.html)
+
+---
+## 🎓 Free certificate
+
+The final quiz has 12 questions. Answer 10 or more correctly to get a certificate with your name, as an image or a PDF. Your name stays in your browser and is not sent anywhere.
+
+![Sample certificate of completion for See Inside CNNs, with the learner's name, the date and the course provider's signature](images/certificate-sample.png)
 
 ---
 ## How to run
